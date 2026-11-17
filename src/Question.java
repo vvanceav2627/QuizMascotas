@@ -8,4 +8,22 @@ public class Question {
         this.category = category;
         this.answers = answers;
     }
+
+    public String getText() {
+        return text;
+    }
+
+    public String getCategory() {
+        return category;
+    }
+
+    public Answer[] getAnswers() {
+        return answers;
+    }
+
+    @Override
+    public String toString() {
+        String result = "[" + category + "]" + text + "\n";
+        return result;
+    }
 }
