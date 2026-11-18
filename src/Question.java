@@ -24,6 +24,10 @@ public class Question {
     @Override
     public String toString() {
         String result = "[" + category + "]" + text + "\n";
-        return result;
+
+    for (int i = 0; i < answers.length; i++) {
+        result += answers[i] + "\n";
+    }
+     return result;
     }
 }
