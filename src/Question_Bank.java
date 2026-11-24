@@ -134,7 +134,189 @@ public class Question_Bank {
                                 new Answer('B', "Galletas de humanos", false),
                                 new Answer('C', "Sobras de la cocina", false)
                         }
-                )
+                ),
+
+            new Question(
+                    "¿Qué hay que hacer cuando un perro se porta mal y muerde por juego?",
+                    "Cómo educar a tu perro",
+                    new Answer[] {
+                            new Answer('A', "Castigarlo fuerte", false),
+                            new Answer('B', "Redirigir la mordida hacia un juguete", true),
+                            new Answer('C', "Ignorarlo siempre", false)
+                    }
+            ),
+            new Question(
+                    "¿Cuál es la mejor forma de enseñar la orden 'siéntate'?",
+                    "Cómo educar a tu perro",
+                    new Answer[] {
+                            new Answer('A', "Gritarle hasta que obedezca", false),
+                            new Answer('B', "Premiarlo justo cuando baja el trasero", true),
+                            new Answer('C', "Empujarlo hacia el suelo", false)
+                    }
+            ),
+            new Question(
+                    "¿Cuánto tiempo deben durar las sesiones de adiestramiento?",
+                    "Cómo educar a tu perro",
+                    new Answer[] {
+                            new Answer('A', "Unas 2 horas seguidas", false),
+                            new Answer('B', "Entre 5 y 10 minutos", true),
+                            new Answer('C', "Hasta que el perro se canse del todo", false)
+                    }
+            ),
+            new Question(
+                    "¿Qué refuerzo funciona mejor en el adiestramiento positivo?",
+                    "Cómo educar a tu perro",
+                    new Answer[] {
+                            new Answer('A', "Premios, caricias o elogios inmediatos", true),
+                            new Answer('B', "Tirones de la correa", false),
+                            new Answer('C', "Gritos y regaños", false)
+                    }
+            ),
+            new Question(
+                    "¿Qué deberías hacer si tu perro ladra sin parar por la ventana?",
+                    "Cómo educar a tu perro",
+                    new Answer[] {
+                            new Answer('A', "Premiarlo con comida para que se calle", false),
+                            new Answer('B', "Reforzar la calma y premiar el silencio", true),
+                            new Answer('C', "Dejarlo ladrar hasta que se canse, sin atender nunca", false)
+                    }
+            ),
+            new Question(
+                    "¿Qué es la socialización en un cachorro?",
+                    "Cómo educar a tu perro",
+                    new Answer[] {
+                            new Answer('A', "Exponerlo de forma positiva a personas, animales y lugares", true),
+                            new Answer('B', "Dejarlo solo para que aprenda a estar tranquilo", false),
+                            new Answer('C', "Llevarlo solo a parques con muchos perros", false)
+                    }
+            ),
+            new Question(
+                    "¿A qué edad suele ser más receptivo un cachorro al aprendizaje?",
+                    "Cómo educar a tu perro",
+                    new Answer[] {
+                            new Answer('A', "A partir de los 5 años", false),
+                            new Answer('B', "Entre las 3 y las 14 semanas de vida", true),
+                            new Answer('C', "Solo cuando ya es adulto", false)
+                    }
+            ),
+            new Question(
+                    "¿Qué significa que un perro tenga 'buena llamada'?",
+                    "Cómo educar a tu perro",
+                    new Answer[] {
+                            new Answer('A', "Que ladra cuando suena el teléfono", false),
+                            new Answer('B', "Que acude cuando se le llama", true),
+                            new Answer('C', "Que obedece solo los gestos de la mano", false)
+                    }
+            ),
+            new Question(
+                    "¿Qué hacer si un perro tira de la correa al pasear?",
+                    "Cómo educar a tu perro",
+                    new Answer[] {
+                            new Answer('A', "Tirar más fuerte para controlarlo", false),
+                            new Answer('B', "Parar y esperar a que afloje la correa antes de avanzar", true),
+                            new Answer('C', "Soltarlo para que no tire", false)
+                    }
+            ),
+            new Question(
+                    "¿Qué papel tiene la rutina en la educación de un perro?",
+                    "Cómo educar a tu perro",
+                    new Answer[] {
+                            new Answer('A', "Ayuda a que entienda qué se espera de él", true),
+                            new Answer('B', "No tiene ninguna importancia", false),
+                            new Answer('C', "Lo aburre y lo hace desobediente", false)
+                    }
+            ),
+            new Question(
+                    "¿Qué debes hacer si tu perro se pone agresivo con otros perros en el parque?",
+                    "Cómo educar a tu perro",
+                    new Answer[] {
+                            new Answer('A', "Dejarlo que se defienda solo", false),
+                            new Answer('B', "Alejarlo con calma y pedir ayuda a un profesional", true),
+                            new Answer('C', "Castigarlo delante de los demás perros", false)
+                    }
+            ),
+            new Question(
+                    "¿Qué significa la orden 'quieto' en el adiestramiento?",
+                    "Cómo educar a tu perro",
+                    new Answer[] {
+                            new Answer('A', "Que el perro se quede parado hasta recibir otra orden", true),
+                            new Answer('B', "Que el perro se tumbe boca arriba", false),
+                            new Answer('C', "Que el perro corra en círculos", false)
+                    }
+            ),
+            new Question(
+                    "¿Qué conviene hacer si el perro no obedece una orden que ya conoce?",
+                    "Cómo educar a tu perro",
+                    new Answer[] {
+                            new Answer('A', "Repetir la orden más alto hasta que obedezca", false),
+                            new Answer('B', "Volver a un paso más fácil y reforzar la orden", true),
+                            new Answer('C', "Pensar que el perro es desobediente por naturaleza", false)
+                    }
+            ),
+            new Question(
+                    "¿Por qué es importante el juego en la vida de un perro?",
+                    "Cómo educar a tu perro",
+                    new Answer[] {
+                            new Answer('A', "Porque le ayuda a gastar energía y a sentirse estimulado", true),
+                            new Answer('B', "Porque sustituye al paseo diario", false),
+                            new Answer('C', "Porque le enseña a no necesitar a sus dueños", false)
+                    }
+            ),
+            new Question(
+                    "¿Qué hacer si un perro tiene miedo a los ruidos fuertes?",
+                    "Cómo educar a tu perro",
+                    new Answer[] {
+                            new Answer('A', "Obligarlo a acercarse al ruido para que se acostumbre", false),
+                            new Answer('B', "Ofrecerle un lugar seguro y exposiciones suaves y graduales", true),
+                            new Answer('C', "Reírse de él para que pierda el miedo", false)
+                    }
+            ),
+            new Question(
+                    "¿Qué es el 'refuerzo negativo' en el adiestramiento?",
+                    "Cómo educar a tu perro",
+                    new Answer[] {
+                            new Answer('A', "Castigar al perro con gritos", false),
+                            new Answer('B', "Quitar algo desagradable cuando el perro hace lo correcto", true),
+                            new Answer('C', "Premiar cada error que comete", false)
+                    }
+            ),
+            new Question(
+                    "¿Qué necesita un perro para portarse bien en casa?",
+                    "Cómo educar a tu perro",
+                    new Answer[] {
+                            new Answer('A', "Límites claros, paciencia y coherencia de toda la familia", true),
+                            new Answer('B', "Que cada miembro de la familia le dé normas distintas", false),
+                            new Answer('C', "Que pueda hacer lo que quiera sin supervisión", false)
+                    }
+            ),
+            new Question(
+                    "¿Cuál es la mejor manera de corregir un mal comportamiento?",
+                    "Cómo educar a tu perro",
+                    new Answer[] {
+                            new Answer('A', "Corregirlo en el momento en que ocurre y premiar la conducta correcta", true),
+                            new Answer('B', "Castigarlo horas después, cuando ya lo ha olvidado", false),
+                            new Answer('C', "Ignorar el problema para que se le pase", false)
+                    }
+            ),
+            new Question(
+                    "¿Qué papel tiene el veterinario en la educación de un perro?",
+                    "Cómo educar a tu perro",
+                    new Answer[] {
+                            new Answer('A', "Ninguno, eso es solo cosa del adiestrador", false),
+                            new Answer('B', "Descartar problemas de salud que puedan causar mal comportamiento", true),
+                            new Answer('C', "Solo sirve para vacunar al perro", false)
+                    }
+            ),
+          new Question(
+                  "Por què adoptar a un perro adulto puede ser buena opción?",
+                  "Cómo educar a tu perro",
+                  new Answer[]{
+                          new Answer('A', "Porque ya tiene carácter definido y muchos ya están educados", true),
+                          new Answer('B', "Porque nunca necesita educación", false),
+                          new Answer('C', "Porque siempre es más barato que un cachorro", false)
+                  }
+          ),
     };
+
 
 }
