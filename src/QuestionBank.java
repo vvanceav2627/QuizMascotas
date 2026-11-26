@@ -1,4 +1,7 @@
-public class Question_Bank {
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
+public class QuestionBank {
     private static final Question [] COLLECTION = {
         new Question(
                 "¿Dónde debe afilar sus uñas un gato?",
@@ -317,6 +320,22 @@ public class Question_Bank {
                   }
           ),
     };
+    public static ArrayList<Question> getRandomQuestions(String category, int amount) {
+        List<Question> filtered = new ArrayList<>();
+        for (Question question : COLLECTION) {
+            if (question.getCategory().equals(category)) {
+                filtered.add(question);
+            }
+        }
+
+        Collections.shuffle(filtered);
+
+        if (amount > filtered.size()) {
+            amount = filtered.size();
+        }
+        return new ArrayList<>(filtered.subList(0, amount));
+    }
+
 
 
 }
