@@ -66,6 +66,21 @@ public class QuizEngine {
         return respuesta;
     }
 
+    private void jugarPartida(ArrayList<Question> preguntas){
+        int aciertos = 0;
+        int fallos = 0;
+        int erroresSeguidos = 0;
+        for (Question pregunta : preguntas){
+            System.out.println(pregunta);
+            char respuesta = pedirRespuesta();
+        char correcta = ' ';
+        for( Answer opcion : pregunta.getAnswers()){
+            if(opcion.isCorrect()){
+                correcta = opcion.getLabel();
+            }
+
+        }
+    }
 
 }
 
