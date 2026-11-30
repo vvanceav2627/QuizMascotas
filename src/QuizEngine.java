@@ -78,11 +78,26 @@ public class QuizEngine {
             if(opcion.isCorrect()){
                 correcta = opcion.getLabel();
             }
+            if (respuesta == correcta) {
+                System.out.println("Correcto");
+                aciertos++;
+            }else {
+                System.out.println("Incorrecto");
+                fallos++;
+                erroresSeguidos++;
+            }
+            if (erroresSeguidos == 3) {
+                System.out.println("Game Over");
+                break;
+            }
+
+                }
+            }
 
         }
     }
 
-}
+
 
 
 
