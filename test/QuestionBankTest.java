@@ -18,4 +18,14 @@ public class QuestionBankTest {
         assertEquals(20, preguntas.size());
     }
 
-}
+    @Test
+    void todasLasPreguntasSonDeLaCategoriaPedida() {
+        ArrayList<Question> categorias = QuestionBank.getRandomQuestions("Cómo educar a tu perro",5);
+        for (Question pregunta : categorias){
+            assertEquals("Cómo educar a tu perro", pregunta.getCategory());
+        }
+
+    }
+
+
+    }
